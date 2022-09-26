@@ -1,5 +1,7 @@
 # GISX 2 Testdaten
 
+## Ablageort
+
 Im Repository sind Testdaten hinterlegt, mit denen ein System zur Schulung aufgebaut werden kann.
 
 Diese Daten sind weniger für die Teilnehmer bestimmt, da diese ja in der Regel bereits über eine GISX 2 Installation verfügen. Eine Weitergabe ist jedoch ohne Probleme möglich.
@@ -14,3 +16,12 @@ Einen ORACLE 12 Dump mit dem entsprechenden Testsystem befindet sich unter [data
 Eine entsprechende Lizenz befindet sich unter [database/gisx2/lizenz/G000n37d20220926130258.lic](https://github.com/Geograt/gisx3-schulung/blob/main/database/gisx2/lizenz/G000n37d20220926130258.lic).
 
 Zur Bereitstellung einer ALK wurden [ALKIS Testdaten der bayrischen Vermessungsverwaltung](https://www.ldbv.bayern.de/service/testdaten.html) importiert. Diese sind ebenfalls unter [testdaten/testdaten_alkis_nas_25832.zip](https://github.com/Geograt/gisx3-schulung/blob/main/testdaten/testdaten_alkis_nas_25832.zip) zu finden.
+
+## Besonderheiten
+
+Im Testsystem wurden einige Kanal-Knoten und Haltungen manuell erfasst. Hierbei handelt es sich nicht um ein vollständiges Netz, sondern nur um einige Datensätze um die Verknüpfung in GISX 3 aufzuzeigen.
+
+Ferner existieren folgende angepasste Spalten:
+
+* Kanal-Knoten (E0101) - C216 - Kostenstelle
+* Kanal-Haltungen (E0102) - C205 - Kostenstelle
