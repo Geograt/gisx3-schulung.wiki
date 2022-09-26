@@ -1,0 +1,16 @@
+# GISX 2 Testdaten
+
+Im Repository sind Testdaten hinterlegt, mit denen ein System zur Schulung aufgebaut werden kann.
+
+Diese Daten sind weniger für die Teilnehmer bestimmt, da diese ja in der Regel bereits über eine GISX 2 Installation verfügen. Eine Weitergabe ist jedoch ohne Probleme möglich.
+
+Bei den Testdaten handelt es sich um eine aktuelle GISX 2.x Installation unter ORACLE. Hierzu wurden nicht die GISX 2 Demodaten verwendet, da diese nicht lagerichtig erfasst wurden. Vielmehr wurde ein neues Testsystem aufgebaut. 
+
+Einen ORACLE 12 Dump mit dem entsprechenden Testsystem befindet sich unter [database/gisx2/oracle_gisx2_20220926.zip](https://github.com/Geograt/gisx3-schulung/blob/main/database/gisx2/oracle_gisx2_20220926.zip). In der ZIP Datei befinden sich zwei Dumps (+ die entsprechenden Logdateien):
+
+* _gisx3schulung_20220926.dmp_ ist eine vollständige GISX 2 Installation
+* _JGISDONGLE_SCHULUNG_20220926.dmp_ enthält den DONGLE Benutzer (für Berechtigungseinstellungen)
+
+Eine entsprechende Lizenz befindet sich unter [database/gisx2/lizenz/G000n37d20220926130258.lic](https://github.com/Geograt/gisx3-schulung/blob/main/database/gisx2/lizenz/G000n37d20220926130258.lic).
+
+Zur Bereitstellung einer ALK wurden [ALKIS Testdaten der bayrischen Vermessungsverwaltung](https://www.ldbv.bayern.de/service/testdaten.html) importiert. Diese sind ebenfalls unter [testdaten/testdaten_alkis_nas_25832.zip](https://github.com/Geograt/gisx3-schulung/blob/main/testdaten/testdaten_alkis_nas_25832.zip) zu finden.
