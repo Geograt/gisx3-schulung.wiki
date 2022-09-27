@@ -26,4 +26,4 @@ Ferner existieren folgende angepasste Spalten:
 * Kanal-Knoten (E0101) - C216 - Kostenstelle
 * Kanal-Haltungen (E0102) - C205 - Kostenstelle
 
-Den Kanal-Knoten und Haltungen wurden Dokumente zugeordnet. Einige mit einem relativen Pfad, andere mit einem absoluten Suchpfad (Struktur auf Rechner CMVIECH). Dies dient dazu, bei der späteren Einbindung des Dokumentenarchives sämtliche Möglichkeiten aufzuzeigen.
+Den Kanal-Knoten und Haltungen wurden Dokumente zugeordnet. Einige mit einem relativen Pfad, andere mit einem absoluten Suchpfad (Struktur auf Rechner CMVIECH). Dies dient dazu, bei der späteren Einbindung des Dokumentenarchives sämtliche Möglichkeiten aufzuzeigen. Die entsprechenden Dokumente befinden sich unter [testdaten/dokumente](https://github.com/Geograt/gisx3-schulung/tree/main/testdaten/dokumente)
