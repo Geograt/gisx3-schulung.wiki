@@ -17,6 +17,8 @@ Eine entsprechende Lizenz befindet sich unter [database/gisx2/lizenz/G000n37d202
 
 Zur Bereitstellung einer ALK wurden [ALKIS Testdaten der bayrischen Vermessungsverwaltung](https://www.ldbv.bayern.de/service/testdaten.html) importiert. Diese sind ebenfalls unter [testdaten/testdaten_alkis_nas_25832.zip](https://github.com/Geograt/gisx3-schulung/blob/main/testdaten/testdaten_alkis_nas_25832.zip) zu finden.
 
+Der Datenbestand wurde auch mit Hilfe von GEX in eine PostgreSQL / PostGIS 15 Datenbank konvertiert und von dort mittels pg_dump exportiert. Das Ergebnis befindet sich unter [database/gisx2/postgres_gisx2_20230511.zip](https://github.com/Geograt/gisx3-schulung/blob/main/database/gisx2/postgres_gisx2_20230511.zip). Im Dump ist ein GISX2 Datastore (Benutzer und Schemaname `gisx2ds`) und GISX3 Datastore (Benutzer und Schemaname `gisx3ds`) enthalten.
+
 ## Besonderheiten
 
 Im Testsystem wurden einige Kanal-Knoten und Haltungen manuell erfasst. Hierbei handelt es sich nicht um ein vollständiges Netz, sondern nur um einige Datensätze um die Verknüpfung in GISX 3 aufzuzeigen.
