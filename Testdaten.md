@@ -29,3 +29,7 @@ Ferner existieren folgende angepasste Spalten:
 Den Kanal-Knoten und Haltungen wurden Dokumente zugeordnet. Einige mit einem relativen Pfad, andere mit einem absoluten Suchpfad. Dies dient dazu, bei der späteren Einbindung des Dokumentenarchives sämtliche Möglichkeiten aufzuzeigen. Die entsprechenden Dokumente befinden sich unter [testdaten/dokumente](https://github.com/Geograt/gisx3-schulung/tree/main/testdaten/dokumente)
 
 # OMM Testdefinition
+
+Zum Anlegen der Testdefinition für die technische Betriebsführung (OMM) steht für PostgreSQL Datenbanken ein entsprechendes SQL Skript unter [database/omm-definition-dichtheitspruefung.sql](https://github.com/Geograt/gisx3-schulung/blob/main/database/omm-definition-dichtheitspruefung.sql) bereit.
+
+Beachte bitte, dass du nach dem Einspielen des SQL Skriptes entweder die erzeugte OMM Definition einmal in der Oberfläche änderst oder den Tomcat Dienst neu startest.
