@@ -1,3 +1,0 @@
-Zum Anlegen der Testdefinition für die technische Betriebsführung (OMM) steht für PostgreSQL Datenbanken ein entsprechendes SQL Skript unter [database/omm-definition-dichtheitspruefung.sql](https://github.com/Geograt/gisx3-schulung/blob/main/database/omm-definition-dichtheitspruefung.sql) bereit.
-
-Beachte bitte, dass du nach dem Einspielen des SQL Skriptes entweder die erzeugte OMM Definition einmal in der Oberfläche änderst oder den Tomcat Dienst neu startest.
